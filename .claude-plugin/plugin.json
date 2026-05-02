@@ -1,0 +1,19 @@
+{
+  "name": "zero-to-first-dollar",
+  "version": "0.1.0",
+  "description": "Eight skills that take you from no business idea to your first paying customer. Action over planning. Customers over products. Conversations over content.",
+  "author": {
+    "name": "Sayem Islam"
+  },
+  "homepage": "https://github.com/sayemnyc/zero-to-first-dollar",
+  "repository": "https://github.com/sayemnyc/zero-to-first-dollar",
+  "license": "MIT",
+  "keywords": [
+    "entrepreneurship",
+    "solopreneur",
+    "first-customer",
+    "validation",
+    "cold-outreach",
+    "indie-hacker"
+  ]
+}
